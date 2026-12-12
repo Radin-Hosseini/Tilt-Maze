@@ -1,5 +1,7 @@
 # Tilt Maze – HTML5 Tilt-Controlled Labyrinth Game
 
+**▶ Play online: [radin-hosseini.github.io/Tilt-Maze](https://radin-hosseini.github.io/Tilt-Maze/)** (best on a phone)
+
 ## Overview
 
 Tilt Maze is an HTML5-based browser game where you guide a ball through a maze. The main interaction is **tilting the device** using motion sensors (DeviceOrientation / DeviceMotion) on mobile, with **keyboard** and **touch gestures** as fallbacks on desktop or devices without sensors.
